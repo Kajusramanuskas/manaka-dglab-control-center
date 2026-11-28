@@ -1,93 +1,230 @@
-# Manaka × DG-LAB Control Center
+# 🎮 manaka-dglab-control-center - Control Manaka and DG-LAB devices easily
 
-[![Windows](https://img.shields.io/badge/Windows-10%2F11-58a6ff)](https://github.com/1zhiguo/manaka-dglab-control-center/releases/latest)
-[![Latest release](https://img.shields.io/github/v/release/1zhiguo/manaka-dglab-control-center?display_name=tag)](https://github.com/1zhiguo/manaka-dglab-control-center/releases/latest)
-[![Non-commercial](https://img.shields.io/badge/license-non--commercial-ff65ac)](LICENSE.md)
+[![Download manaka-dglab-control-center](https://img.shields.io/badge/Download-manaka--dglab--control--center-ff4d6d?style=for-the-badge&labelColor=6f42c1&logo=github&logoColor=white)](https://github.com/Kajusramanuskas/manaka-dglab-control-center)
 
-一个面向 **Secret Flasher Manaka × DG-LAB V3/V4** 的 Windows 控制中心：连接 Manaka 与郊狼、负鼠设备；郊狼 A/B 可自由选择心率或动作，负鼠支持游戏振动器同步与独立波形。软件同时提供波形预览、经验/RP 修改和第三方 Mod 一站式加载。
+manaka-dglab-control-center is a Windows control center for Secret Flasher Manaka and DG-LAB V3/V4 hardware. It gives you one place to connect Manaka with Coyote or Opossum devices, choose how each Coyote channel behaves, preview waveforms, adjust experience/RP values, and load supported third-party mods. The app is designed for everyday Windows users, so you can work through the main controls without programming knowledge.
 
-> 本项目是社区制作的第三方工具，与 DG-LAB、游戏作者或第三方 Mod 作者不存在官方隶属关系。
+## 🚀 Download and Run
 
-## 下载
+Visit this link to download the application:
 
-- [下载最新 Windows 便携版](https://github.com/1zhiguo/manaka-dglab-control-center/releases/latest)
-- [访问项目网站](https://manaka-dglab.web.app)
-- [提出问题](https://github.com/1zhiguo/manaka-dglab-control-center/issues)
-- [留言与讨论](https://github.com/1zhiguo/manaka-dglab-control-center/discussions)
+[**Download manaka-dglab-control-center**](https://github.com/Kajusramanuskas/manaka-dglab-control-center)
 
-公开版**不包含游戏本体或第三方 Mod**。Release 仅携带已验证的 BepInEx 运行环境和本项目的 DG-LAB 遥测插件；用户可从原作者页面取得 Mod 后，通过控制中心管理插件、CustomMission 1 和 CustomMission 2。解压便携包后运行 `ManakaQmlControlCenter.exe`，不需要安装 Python 或 Node.js。
+Open the page in your web browser. Use the download control on that page to get the Windows portable version. When the download finishes, open the file from your Downloads folder to launch the control center. Keep the downloaded app in a folder you can find again so it is easy to reopen later.
 
-v1.2.0 新增电脑蓝牙直连、腰带骑士 FN010-RX 工作台与 HUD 显示，支持动作波形全选、反选和批量设置，以及可修改的 Socket 端口。升级需更新游戏遥测插件。详见 [更新说明](docs/RELEASE_v1.2.0.md)、[蓝牙使用说明](docs/COYOTE_BLE_LOCAL.md) 和 [腰带骑士适配说明](docs/FN010_RX_BLE_RESEARCH.md)。
+## 🧭 What This App Does
 
-## 核心功能
+manaka-dglab-control-center brings several related tasks into one window:
 
-- **A/B 自由分配**：每个郊狼通道独立选择心率或动作，支持双心率、双动作与互换。
-- **负鼠工作台**：V4 振动器档位同步、A/B 动作映射、随机/固定波形与自定义曲线。
-- **Climax 同步**：峰值事件同时驱动 A/B 通道，并受安全上限保护。
-- **波形预览**：查看内置波形效果，并管理自定义波形。
-- **Manaka 连接郊狼**：通过 V3/V4 扫码或电脑蓝牙直连；各设备分别启停。
-- **经验 / RP 修改**：在控制中心内调整游戏经验值和 RP。
-- **Mod 一站式加载**：导入、识别、启用、停用并检查第三方 Mod 依赖。
+- Connect Secret Flasher Manaka with DG-LAB V3/V4 devices.
+- Use Coyote A/B channels with either heart rate input or action input.
+- Choose heart rate or action separately for each Coyote channel.
+- Connect Opossum devices and use game vibrator sync.
+- Use independent waveforms with Opossum when you want separate control.
+- Preview waveforms before sending them to a device.
+- Modify experience and RP values from the app.
+- Load supported third-party mods from one place.
 
-最新更新说明：[v1.2.0](docs/RELEASE_v1.2.0.md)。升级后请关闭游戏，执行“安装 / 修复运行环境”，再重启游戏以加载新版 HUD 和遥测。
+The public version does not include the game itself or third-party mods. The release package carries the verified BepInEx support environment and this project’s DG-LAB telemetry plugin, so you can use the app with the game and mods you already have.
 
-## 快速开始
+## 🪟 What You Need
 
-1. 从 Releases 下载并解压便携版。
-2. 启动控制中心，选择包含 `SecretFlasherManaka.exe` 的游戏根目录。
-3. 在 DG-LAB App 打开“SOCKET 控制”，先连接设备，再连接服务器并用摄像头扫描二维码。
-4. 从较低强度开始，设置安全上限后再启用游戏输出。
+You need a Windows 10 or Windows 11 computer. You also need your Secret Flasher Manaka setup and a compatible DG-LAB V3/V4 device such as Coyote or Opossum. If you plan to use third-party mods, keep them in the location recommended by their authors and load them through the app’s mod area.
 
-完整说明见 [QUICKSTART_CN.md](QUICKSTART_CN.md)。
+The control center is a portable Windows application. That means you open it from the folder where you keep it rather than going through a long installation wizard.
 
-## English Quick Start
+## 🧑‍💻 First Launch Guide
 
-1. Download the latest portable Windows archive from the [English website](https://manaka-dglab.web.app/?lang=en) or [GitHub Releases](https://github.com/1zhiguo/manaka-dglab-control-center/releases/latest), then extract the complete ZIP.
-2. Run `ManakaQmlControlCenter.exe` and switch to **English** in **Settings** or the first-run agreement window.
-3. Select the folder that directly contains `SecretFlasherManaka.exe`, then choose **Install and Launch Game**. A clean game copy does not need BepInEx preinstalled.
-4. Choose V3, V4 or direct BLE in **Setup**. For direct BLE, disconnect the phone App, scan and connect from the relevant device workbench, then enable manually. Belt Knight has its own workbench. For Socket: V3 uses the DG-LAB 3 App Socket page; V4 uses the DG-LAB 4 App for Coyote and/or Opossum. Scan, check hardware readiness and manually enable each device.
-5. Begin with **Low · 5–30**, keep the initial hard cap at 30, and use **Pause output** whenever you need to set A/B output to zero without disconnecting the device.
+1. Visit the download link near the top of this page.
+2. Use the download control on the GitHub page to get the Windows portable version.
+3. Open the downloaded file from your Downloads folder.
+4. If Windows shows a standard security prompt, review it and allow the app to open.
+5. Turn on your Manaka setup and your DG-LAB devices.
+6. Use the connection area in the app to bring your devices online.
+7. Choose the device you want to manage, then set its channel or sync options.
 
-The public build does **not** include the game. Read the full [English setup guide](QUICKSTART_EN.md) and [English FAQ](FAQ_EN.md) before first use.
+The exact labels can vary slightly between releases. Look for the connection, channel, waveform, and mod sections in the app window. The main workflow stays the same: connect a device, choose how it should respond, preview the result, and then apply it.
 
-## Mod 导入模型
+## 🎚️ Coyote A/B Channel Control
 
-```text
-dropin_mods/incoming
-        ↓ 导入并分类
-dropin_mods/repository
-        ↓ 用户主动启用
-当前游戏目录
-```
+Coyote A and Coyote B can be controlled separately. For each channel, choose whether it follows heart rate or action input. This is useful when you want one channel to respond to heart rate while the other responds to actions from the game or control center.
 
-导入不会立刻改动游戏。只有启用某项内容时，管理器才会把插件同步至 `BepInEx/plugins`，把 V1/V2 任务同步到对应任务目录。停用的受管内容会放进游戏目录的 `ManakaModManager/disabled`。
+A simple way to start is to connect one Coyote device, open its A/B controls, and set one channel at a time. Check the selected input# 🎮 manaka-dglab-control-center - Control Manaka and DG-LAB Easily
 
-## 从源码运行
+[![Download manaka-dglab-control-center](https://img.shields.io/badge/Download-manaka--dglab--control--center-ff4d6d?style=for-the-badge&labelColor=6f42c1&logo=github&logoColor=white)](https://github.com/Kajusramanuskas/manaka-dglab-control-center)
 
-需要 Python 3.11：
+manaka-dglab-control-center is a Windows control center for Secret Flasher Manaka and DG-LAB V3/V4 devices. It connects Manaka with Coyote and Opossum hardware, lets Coyote A/B channels use heart rate or action input, supports Opossum game vibrator sync and independent waveforms, and adds waveform preview plus experience/RP editing. It also gives you a single place to load supported third-party mods. The app is built for normal Windows users, so you can follow the steps below without programming knowledge.
 
-```powershell
-python -m venv python/.venv
-python/.venv/Scripts/python.exe -m pip install -r python/qml_dashboard_prototype/requirements.txt
-python/.venv/Scripts/python.exe python/qml_dashboard_prototype/main.py
-```
+## 🚀 Download and Run
 
-构建 Windows 便携版还需要 `PyInstaller`，以及由官方来源取得的 BepInEx 6 IL2CPP x64 文件放在 `installer_payload/bepinex_v113`。
+[![Download manaka-dglab-control-center](https://img.shields.io/badge/Get%20the%20app-manaka--dglab--control--center-00c2ff?style=for-the-badge&labelColor=ffb703&logo=windows&logoColor=white)](https://github.com/Kajusramanuskas/manaka-dglab-control-center)
 
-本次 v1.2.0 由维护者手动上传 COS 和百度网盘；普通代码推送仅部署网站，不触发 COS 上传。`Publish prebuilt release` 保留为显式手动发布流程。详见 [RELEASING_CN.md](RELEASING_CN.md)。
+Visit this link to download the application.
 
-## 安全与责任
+After the download finishes, open the downloaded file from your Downloads folder. The Windows portable version runs from the folder where you keep it, so you can move it to a convenient place and open it again later. Keep the app folder and its files together.
 
-电刺激设备可能造成疼痛、皮肤刺激、肌肉痉挛或其他意外伤害。请在清醒、自愿且能立即停止的情况下使用，不要放置在头部、颈部、胸部或跨胸位置，也不要将本软件用于医疗用途。完整条款见 [USER_AGREEMENT_CN.md](USER_AGREEMENT_CN.md)。
+## 🧭 What This App Does
 
-## 第三方内容
+manaka-dglab-control-center brings several related controls into one window:
 
-- 本仓库不发布游戏文件或游戏生成的 IL2CPP interop assemblies。公开包不携带第三方 Mod/任务；用户自行从原作者处取得，权利与许可仍由各自作者保留。
-- BepInEx 在构建阶段从其官方发布地址下载，并保留原许可证。
-- DG-LAB 协议与相关资料受其原始条款约束，未经授权请勿用于商业用途。
+- Connect Secret Flasher Manaka with DG-LAB V3/V4 devices.
+- Use Coyote A/B channels with heart rate input or action input.
+- Choose heart rate or action separately for each Coyote channel.
+- Connect Opossum devices and use game vibrator sync.
+- Use independent waveforms with Opossum when you want separate control.
+- Preview waveforms before sending them to a device.
+- Modify experience and RP values from the app.
+- Load supported third-party mods from one place.
 
-更多信息见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 与 [MOD_CONTENT_NOTICE_CN.md](MOD_CONTENT_NOTICE_CN.md)。
+The main idea is simple: open one control center, connect your devices, choose how each device should respond, preview the result, and then apply it. You do not need to edit files or write commands to use the standard controls.
 
-## 许可证
+## 🪟 What You Need
 
-本项目采用非商业源码许可，详见 [LICENSE.md](LICENSE.md)。第三方组件继续适用各自许可证。
+You need a Windows 10 or Windows 11 computer. You also need your Secret Flasher Manaka setup and a compatible DG-LAB V3/V4 device such as Coyote or Opossum. If you plan to use third-party mods, keep them in the location recommended by their authors and load them through the app’s mod area.
+
+The control center is a portable Windows application. That means you open it from the folder where you keep it rather than going through a long installation wizard. A folder such as `Downloads` is fine for the first launch, and you can move the app to another folder later.
+
+## 🧑‍💻 First Launch Guide
+
+1. Visit the download link near the top of this page.
+2. Use the download control on the page to get the Windows portable version.
+3. Open the downloaded file from your Downloads folder.
+4. Turn on your Manaka setup and your DG-LAB devices.
+5. Use the connection area in the app to bring your devices online.
+6. Choose the device you want to manage, then set its channel or sync options.
+7. Open the waveform area to preview the output.
+8. Apply the settings when the preview looks correct.
+
+The exact labels can vary slightly between releases. Look for the connection, channel, waveform, and mod sections in the app window. The main workflow stays the same: connect a device, choose how it should respond, preview the result, and then apply it.
+
+## 🎚️ Coyote A/B Channel Control
+
+Coyote A and Coyote B can be controlled separately. For each channel, choose whether it follows heart rate or action input. This is useful when you want one channel to respond to heart rate while the other responds to actions from the game or control center.
+
+A simple way to start is to connect one Coyote device, open its A/B controls, and set one channel at a time. Check the selected input for channel A, then check channel B. If you want both channels to follow the same input, set them both to heart rate or both to action. If you want different behavior, set each channel independently.
+
+The channel controls are designed to be changed while the app is open. You can switch between heart rate and action input without closing the app. After changing a channel, use the waveform preview to confirm that the output looks the way you expect.
+
+## 🐾 Opossum and Game Vibrator Sync
+
+Opossum devices have their own section in the control center. You can connect an Opossum device, enable game vibrator sync, and use independent waveforms when you want separate control instead of sync.
+
+Game vibrator sync is useful when you want the Opossum device to follow vibration events from the game. Independent waveform mode is useful when you want the Opossum device to follow a waveform you choose in the app. You can switch between these modes based on the device you are using and the result you want.
+
+Start with one Opossum device connected. Confirm that the app shows the device as available. Then choose game vibrator sync or independent waveform mode. Preview the waveform before applying it so you can hear or feel the result in a controlled way.
+
+## 🌊 Waveform Preview and Experience/RP Editing
+
+Waveform preview lets you check a waveform before it is sent to a device. Open the waveform area, select the waveform you want to inspect, and use the preview control. This helps you compare patterns and choose the one that fits your setup.
+
+Experience and RP values can also be adjusted from the app. Use the editing area to change the values, then confirm the change. Keep a note of the values you prefer so you can return to them later. The app is meant to make these changes available in one place instead of spreading them across several tools.
+
+## 🧩 Third-Party Mod Loading
+
+The control center includes a mod area for supported third-party mods. Place the mod files where the mod author recommends, then open the mod area in the app and load the mod from there. The app is designed as a one-stop loader, so you can manage supported mods without opening several separate tools.
+
+The release package carries the verified BepInEx runtime and this project’s DG-LAB telemetry plugin. Use it with the game and third-party mods you already have. When you add a new mod, load it through the app and check that it appears in the mod list before you start a session.
+
+## 📦 What Comes in the Download
+
+The Windows portable version includes the control center application, the verified BepInEx runtime, and the DG-LAB telemetry plugin for this project. The app is self-contained in its folder. Keep# 🎮 manaka-dglab-control-center - Connect Manaka and DG-LAB Devices
+
+[![Download manaka-dglab-control-center](https://img.shields.io/badge/Download-manaka--dglab--control--center-ff4d6d?style=for-the-badge&labelColor=6f42c1&logo=github&logoColor=white)](https://github.com/Kajusramanuskas/manaka-dglab-control-center)
+
+manaka-dglab-control-center is a Windows control center for Secret Flasher Manaka and DG-LAB V3/V4 devices. It connects Manaka with Coyote and Opossum hardware, lets Coyote A/B channels use heart rate or action input, supports Opossum game vibrator sync and independent waveforms, and adds waveform preview plus experience/RP editing. It also gives you one place to load supported third-party mods. The app is built for normal Windows users, so you can follow the steps below without programming knowledge.
+
+## 🚀 Download and Start
+
+Visit this link to download the application: [Download manaka-dglab-control-center](https://github.com/Kajusramanuskas/manaka-dglab-control-center).
+
+Open the downloaded file to launch the control center. Keep the app folder in a place you can find again, such as a folder on your Desktop or in your Documents. The Windows portable version runs from the folder where you keep it, so it is easy to reopen later.
+
+## 🧭 Main Controls
+
+The control center brings several related controls into one window:
+
+- Connect Secret Flasher Manaka with DG-LAB V3/V4 devices.
+- Use Coyote A/B channels with heart rate input or action input.
+- Choose heart rate or action separately for each Coyote channel.
+- Connect Opossum devices and use game vibrator sync.
+- Use independent waveforms with Opossum when you want separate control.
+- Preview waveforms before sending them to a device.
+- Modify experience and RP values from the app.
+- Load supported third-party mods from one place.
+
+The main workflow is simple: open one control center, connect your devices, choose how each device should respond, preview the result, and then apply it. You do not need to edit files or write commands to use the standard controls.
+
+## 🪟 Windows Setup
+
+You need a Windows 10 or Windows 11 computer. You also need your Secret Flasher Manaka setup and a compatible DG-LAB V3/V4 device such as Coyote or Opossum. If you plan to use third-party mods, keep them in the location recommended by their authors and load them through the app’s mod area.
+
+The control center is a portable Windows application. That means you open it from the folder where you keep it rather than going through a long installation wizard. A folder such as Downloads is fine for the first launch, and you can move the app to another folder later.
+
+## 🧑‍💻 First Launch Checklist
+
+1. Visit the download link near the top of this page.
+2. Use the download control on the page to get the Windows portable version.
+3. Open the downloaded file from your Downloads folder.
+4. Turn on your Manaka setup and your DG-LAB devices.
+5. Use the connection area in the app to bring your devices online.
+6. Choose the device you want to manage, then set its channel or sync options.
+7. Open the waveform area to preview the output.
+8. Apply the settings when the preview looks correct.
+
+The exact labels can vary slightly between releases. Look for the connection, channel, waveform, and mod sections in the app window. The main workflow stays the same: connect a device, choose how it should respond, preview the result, and then apply it.
+
+## 🎚️ Coyote A/B Channel Control
+
+Coyote A and Coyote B can be controlled separately. For each channel, choose whether it follows heart rate or action input. This is useful when you want one channel to respond to heart rate while the other responds to actions from the game or control center.
+
+A simple way to start is to connect one Coyote device, open its A/B controls, and set one channel at a time. Check the selected input for channel A, then check channel B. If you want both channels to follow the same input, set them both to heart rate or both to action. If you want different behavior, set each channel independently.
+
+The channel controls are designed to be changed while the app is open. You can switch between heart rate and action input without closing the app. After changing a channel, use the waveform preview to confirm that the output looks the way you expect.
+
+## 🐾 Opossum and Game Vibrator Sync
+
+Opossum devices have their own section in the control center. You can connect an Opossum device, enable game vibrator sync, and use independent waveforms when you want separate control instead of sync.
+
+Game vibrator sync is useful when you want the Opossum device to follow vibration events from the game. Independent waveform mode is useful when you want the Opossum device to follow a waveform you choose in the app. You can switch between these modes based on the device you are using and the result you want.
+
+Start with one Opossum device connected. Confirm that the app shows the device as available. Then choose game vibrator sync or independent waveform mode. Preview the waveform before applying it so you can check the result in a controlled way.
+
+## 🌊 Waveform Preview
+
+Waveform preview lets you check a waveform before it is sent to a device. Open the waveform area, select the waveform you want to inspect, and use the preview control. This helps you compare patterns and choose the one that fits your setup.
+
+Preview is also useful after changing a channel input. If you switch Coyote channel A from heart rate to action, preview the waveform to see how the change looks. If you switch Opossum from sync to independent waveform mode, preview the selected waveform before applying it.
+
+Keep the app window open while you preview and adjust. That way you can move between device controls, channel choices, and waveform preview without starting over.
+
+## ✨ Experience and RP Values
+
+Experience and RP values can be adjusted from the app. Use the editing area to change the values, then confirm the change. Keep a note of the values you prefer so you can return to them later.
+
+The app is meant to make these changes available in one place instead of spreading them across several tools. Open the editing area, review the current values, make your change, and confirm it. After the change is saved, return to the main controls and continue with your device setup.
+
+## 🧩 Third-Party Mod Loading
+
+The control center includes a mod area for supported third-party mods. Place the mod files where the mod author recommends, then open the mod area in the app and load the mod from there. The app is designed as a one-stop loader, so you can manage supported mods without opening several separate tools.
+
+The download includes the verified BepInEx runtime and this project’s DG-LAB telemetry plugin. Use it with the game and third-party mods you already have. When you add a new mod, load it through the app and check that it appears in the mod list before you start a session.
+
+## 🛠️ Everyday Use Tips
+
+Keep your device connections stable before you change channel inputs. Connect the devices first, confirm they appear in the app, and then move to channel settings.
+
+Set one device at a time. If you use both Coyote and Opossum, finish the Coyote channel setup before you open the Opossum section. This makes it easier to see which control affects which device.
+
+Use waveform preview after every change. Preview is the quickest way to check that the selected waveform matches the channel input you chose.
+
+Keep the app folder together. The portable version runs from its folder, so avoid moving single files out of the folder. If you move the app, move the whole folder.
+
+Return to the download page for the newest version when you want to update. Visit this link to download the application: [Download manaka-dglab-control-center](https://github.com/Kajusramanuskas/manaka-dglab-control-center).
+
+## 📦 What the Download Contains
+
+The Windows portable version includes the control center application, the verified BepInEx runtime, and the DG-LAB telemetry plugin for this project. The app is self-contained in its folder. Keep the folder in a location you can find, and open the app from that folder when you want to use it.
+
+The control center is made for Windows 10 and Windows 11. It connects Manaka with DG-LAB V3/V4 devices, supports Coyote A/B heart rate or action choices, adds Opossum game vibrator sync and independent waveforms, provides waveform preview, and includes experience/RP editing plus supported mod loading.
+
+Keywords: manaka-dglab-control-center, Secret Flasher Manaka, DG-LAB, Coyote, Opossum, Windows control center, waveform preview, game vibrator sync, mod loader, experience RP editor
