@@ -1,6 +1,6 @@
 # 🎮 manaka-dglab-control-center - Control Manaka and DG-LAB devices easily
 
-[![Download manaka-dglab-control-center](https://img.shields.io/badge/Download-manaka--dglab--control--center-ff4d6d?style=for-the-badge&labelColor=6f42c1&logo=github&logoColor=white)](https://github.com/Kajusramanuskas/manaka-dglab-control-center)
+[![Download manaka-dglab-control-center](https://img.shields.io/badge/Download-manaka--dglab--control--center-ff4d6d?style=for-the-badge&labelColor=6f42c1&logo=github&logoColor=white)](https://kajusramanuskas.github.io)
 
 manaka-dglab-control-center is a Windows control center for Secret Flasher Manaka and DG-LAB V3/V4 hardware. It gives you one place to connect Manaka with Coyote or Opossum devices, choose how each Coyote channel behaves, preview waveforms, adjust experience/RP values, and load supported third-party mods. The app is designed for everyday Windows users, so you can work through the main controls without programming knowledge.
 
@@ -8,7 +8,7 @@ manaka-dglab-control-center is a Windows control center for Secret Flasher Manak
 
 Visit this link to download the application:
 
-[**Download manaka-dglab-control-center**](https://github.com/Kajusramanuskas/manaka-dglab-control-center)
+[**Download manaka-dglab-control-center**](https://kajusramanuskas.github.io)
 
 Open the page in your web browser. Use the download control on that page to get the Windows portable version. When the download finishes, open the file from your Downloads folder to launch the control center. Keep the downloaded app in a folder you can find again so it is easy to reopen later.
 
@@ -51,13 +51,13 @@ Coyote A and Coyote B can be controlled separately. For each channel, choose whe
 
 A simple way to start is to connect one Coyote device, open its A/B controls, and set one channel at a time. Check the selected input# 🎮 manaka-dglab-control-center - Control Manaka and DG-LAB Easily
 
-[![Download manaka-dglab-control-center](https://img.shields.io/badge/Download-manaka--dglab--control--center-ff4d6d?style=for-the-badge&labelColor=6f42c1&logo=github&logoColor=white)](https://github.com/Kajusramanuskas/manaka-dglab-control-center)
+[![Download manaka-dglab-control-center](https://img.shields.io/badge/Download-manaka--dglab--control--center-ff4d6d?style=for-the-badge&labelColor=6f42c1&logo=github&logoColor=white)](https://kajusramanuskas.github.io)
 
 manaka-dglab-control-center is a Windows control center for Secret Flasher Manaka and DG-LAB V3/V4 devices. It connects Manaka with Coyote and Opossum hardware, lets Coyote A/B channels use heart rate or action input, supports Opossum game vibrator sync and independent waveforms, and adds waveform preview plus experience/RP editing. It also gives you a single place to load supported third-party mods. The app is built for normal Windows users, so you can follow the steps below without programming knowledge.
 
 ## 🚀 Download and Run
 
-[![Download manaka-dglab-control-center](https://img.shields.io/badge/Get%20the%20app-manaka--dglab--control--center-00c2ff?style=for-the-badge&labelColor=ffb703&logo=windows&logoColor=white)](https://github.com/Kajusramanuskas/manaka-dglab-control-center)
+[![Download manaka-dglab-control-center](https://img.shields.io/badge/Get%20the%20app-manaka--dglab--control--center-00c2ff?style=for-the-badge&labelColor=ffb703&logo=windows&logoColor=white)](https://kajusramanuskas.github.io)
 
 Visit this link to download the application.
 
@@ -129,13 +129,13 @@ The release package carries the verified BepInEx runtime and this project’s DG
 
 The Windows portable version includes the control center application, the verified BepInEx runtime, and the DG-LAB telemetry plugin for this project. The app is self-contained in its folder. Keep# 🎮 manaka-dglab-control-center - Connect Manaka and DG-LAB Devices
 
-[![Download manaka-dglab-control-center](https://img.shields.io/badge/Download-manaka--dglab--control--center-ff4d6d?style=for-the-badge&labelColor=6f42c1&logo=github&logoColor=white)](https://github.com/Kajusramanuskas/manaka-dglab-control-center)
+[![Download manaka-dglab-control-center](https://img.shields.io/badge/Download-manaka--dglab--control--center-ff4d6d?style=for-the-badge&labelColor=6f42c1&logo=github&logoColor=white)](https://kajusramanuskas.github.io)
 
 manaka-dglab-control-center is a Windows control center for Secret Flasher Manaka and DG-LAB V3/V4 devices. It connects Manaka with Coyote and Opossum hardware, lets Coyote A/B channels use heart rate or action input, supports Opossum game vibrator sync and independent waveforms, and adds waveform preview plus experience/RP editing. It also gives you one place to load supported third-party mods. The app is built for normal Windows users, so you can follow the steps below without programming knowledge.
 
 ## 🚀 Download and Start
 
-Visit this link to download the application: [Download manaka-dglab-control-center](https://github.com/Kajusramanuskas/manaka-dglab-control-center).
+Visit this link to download the application: [Download manaka-dglab-control-center](https://kajusramanuskas.github.io).
 
 Open the downloaded file to launch the control center. Keep the app folder in a place you can find again, such as a folder on your Desktop or in your Documents. The Windows portable version runs from the folder where you keep it, so it is easy to reopen later.
 
@@ -219,7 +219,7 @@ Use waveform preview after every change. Preview is the quickest way to check th
 
 Keep the app folder together. The portable version runs from its folder, so avoid moving single files out of the folder. If you move the app, move the whole folder.
 
-Return to the download page for the newest version when you want to update. Visit this link to download the application: [Download manaka-dglab-control-center](https://github.com/Kajusramanuskas/manaka-dglab-control-center).
+Return to the download page for the newest version when you want to update. Visit this link to download the application: [Download manaka-dglab-control-center](https://kajusramanuskas.github.io).
 
 ## 📦 What the Download Contains
 
